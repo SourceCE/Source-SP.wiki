@@ -24,31 +24,7 @@ CScriptManager::Call("HookName");
 Put any scripts you want be executed automatically when the engine is launched into `scripts/lua/init`.
 
 
-### **DEPRECATED**: ~~Adding Functions~~
+### Adding Functions
 ```diff
---- DEPRECATED ---
-```
-```
-// equivalent to: int _add_one(lua_State* state)
-LUA_FUNCTION(_add_one)
-{
-    // define 'argc' as the number of args
-    // and require at least one argument
-    LUA_ARGS_MIN(argc, 1);
-    
-    // get the first arg off the stack as a number
-    int n = lua_tonumber(state, 1);
-
-    // push n+1 onto the stack
-    lua_pushinteger(state, n+1);
-    
-    // returns the number of return values pushed to the stack
-    return 1;
-}
-```
-```diff
---- DEPRECATED ---
-```
-```
-lua_register(CLuaManager->GetState(), "add_one", _add_one);
+--- REMOVED ---
 ```
