@@ -1,18 +1,22 @@
-**Note**: Most of this might change.
+**Note**: Most of this will change.
 
 ## Getting Started
 
-First of all, include the scripting manager.
+First of all, include the scripting manager (Scripto).
 
 
 ```c++
-#include "sdk2013ce/scriptmanager.h"
+#include "..\scripto\scripto.h"
 ```
 
 This exposes the `CScriptManager` static class, which you can use to connect with the scripting system.
 
 ### Adding Hooks
-Hooks are global functions that get called by C++ code.
+Hooks are global functions that get called by C++ code. First, register you hook:
+```c++
+CScriptManager::AddHook("HookName");
+```
+Typically, it's good practice to do this all in one place, like `DLLInit`.
 
 Calling hooks from your game code is very easy.
 ```c++
