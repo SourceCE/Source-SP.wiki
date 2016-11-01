@@ -3,7 +3,7 @@ __This tutorial will eventually be put into the source code itself (when it's fi
 
 I will update this with pictures later, but for right now here's how to install Source2013CE. (if you want to just play a mod and not develop for this branch... we'll talk to you later.)
 
-Be forewarned though: At this stage of development, __ONLY THE 'SP' BRANCH IS BEING WORKED ON, SO YOU CANNOT USE THE FEATURES INCLUDED THE 'SP' BRANCH WITH THE 'MP' BRANCH. THIS TUTORIAL WILL ONLY FOCUS ON THE 'SP' BRANCH.__
+Be forewarned though: At this stage of development, __ONLY THE `sp` BRANCH IS BEING WORKED ON, SO YOU CANNOT USE THE FEATURES INCLUDED THE `sp` BRANCH WITH THE `mp` BRANCH. THIS TUTORIAL WILL ONLY FOCUS ON THE `sp` BRANCH.__
 
 Also I'm taking this stuff from [this wiki page](https://developer.valvesoftware.com/wiki/Source_SDK_2013), so these directions are for Windows users.
 
