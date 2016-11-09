@@ -5,7 +5,7 @@ I will update this with pictures later, but for right now here's how to install 
 
 Be forewarned though: At this stage of development, __ONLY THE `sp` BRANCH IS BEING WORKED ON, SO YOU CANNOT USE THE FEATURES INCLUDED THE `sp` BRANCH WITH THE `mp` BRANCH. THIS TUTORIAL WILL ONLY FOCUS ON THE `sp` BRANCH.__
 
-Also I'm taking this stuff from [this wiki page](https://developer.valvesoftware.com/wiki/Source_SDK_2013), so these directions are for Windows users.
+Also I'm using [this wiki page](https://developer.valvesoftware.com/wiki/Source_SDK_2013) for a lot of this content, so these directions are only for Windows users.
 
 # REQUIREMENTS
 * [The Source2013CE source code](https://github.com/SourceCommunityEditionTeam/SourceCommunityEdition): You're on its GitHub page right now. Just remove everything after `/SourceCommunityEdition` in the URL and you will be able to download it. Just click the green `Clone or download` button.
@@ -22,7 +22,7 @@ Also I'm taking this stuff from [this wiki page](https://developer.valvesoftware
     * The link takes you to a download page. Just click the red `Download` button to download.
      ![](http://i.imgur.com/3V0YiL5.png)
 * [Microsoft Speech SDK 5.1](http://www.microsoft.com/en-us/download/confirmation.aspx?id=10121): Possibly for FacePoser, though it is somehow required for everything.
-    * After you extract the SDK and run Microsoft Speech SDK 5.1.msi, copy the files to your source code folder. The path is the root folder followed by `\sp\src\utils\sapi51`. ![](http://i.imgur.com/5VcqB79.png)
+    * After you extract the SDK and run `Microsoft Speech SDK 5.1.msi`, copy the files to your source code folder. The path is `<path-to-root>\sp\src\utils\sapi51`. ![](http://i.imgur.com/5VcqB79.png)
     * __You need to make some edits to sphelper.h before you continue:__
 
      You can find it by looking in the `Include` folder.
@@ -39,12 +39,19 @@ Also I'm taking this stuff from [this wiki page](https://developer.valvesoftware
      Line 2368
 
      `const WCHAR * PropertyStringValue() const`
+
      `{`
+
          `// Search for the first NULL and return pointer to the char past it.`
+
          `SPDBG_ASSERT(eEventId == SPEI_PROPERTY_STRING_CHANGE);`
+
          `const WCHAR * psz = (const WCHAR *)lParam; // moved this from for init`
+
          `for (; *psz; psz++) {}`
+
          `return psz + 1;`
+
      `}`
 
      Line 2560
@@ -55,7 +62,26 @@ Also I'm taking this stuff from [this wiki page](https://developer.valvesoftware
 
      `pphoneId += wcslen((const wchar_t *)pphoneId) + 1; // improper casting`
 
-#SETTING UP THE GAME FOLDER
+#SETTING UP THE SDK BASE (THE BASE GAME FILES NEEDED TO PLAY)
+If you have never played a singleplayer Source 2013 mod before, follow these instructions. If you have, you don't need to follow this because you have already set this up.
+
+Open up Steam. Click on the `Library` tab and select `Tools (#)`
+
+`insert image here`
+
+Scroll down until you see `Source SDK 2013 Base Singleplayer`. Double-click to install.
+
+`insert image here`
+
+Once you're done downloading it, right-click it and select `Properties.`
+
+`insert image here`
+
+Click on the `Betas` tab and change the top dropdown to `upcoming`. More files will start downloading. This is normal.
+
+`insert image here`
+
+#SETTING UP THE MOD FOLDER
 Go to your source code (which you _should_ have extracted by now and installed the speech SDK into). Go into the `sp` folder.
 ![](http://i.imgur.com/48pz2BN.png)
 
@@ -72,5 +98,33 @@ Now go back to your source and pull back up the `sp` folder, but _this_ time go 
 
 Run `createsource2013ce.bat` to create the Visual Studio solution. This allows you to edit the code in Visual Studio.
 ![](http://i.imgur.com/5cQOS59.png)
+
+If you only have VS2013 installed, go ahead and double-click the new solution that was just created. 
+
+If you have multiple versions of VS installed (like me), open VS2013, go to `File>Open...>Solution` and open the solution that way.
+
+`insert image here`
+
+You may get errors saying some projects is out-of-date. Just click OK to update the projects.
+
+`insert image here`
+
+We need to make some changes in order to compile the code correctly. On the menu bar, click on `Build>Configuration Manager`. A dialogue box will open. Find a dropdown with `Debug` selected and change it to `Release`. Click `OK`.
+
+`insert image here`
+
+Now go back to the `Build` menu on the menu bar and select `Build Solution.` from it. This is a good time to get a cup of coffee, because you're going to be here for a while.
+
+`insert image here`
+
+Once you're done, you need to find client.dll and server.dll. You can find those in the following places:
+* client.dll: `<path-to-git>\sp\src\game\client\Release_mod_[]`
+* server.dll: `<path-to-git>\sp\src\game\server\Release_mod_[]`
+
+### WIP NOTE: The [] is a placeholder.
+
+Copy these files to `<path-to-sourcemods>\sdk2013ce\bin`. These are the files your game needs in order to play your mod.
+
+`insert image here`
 
 # THIS PAGE IS CURRENTLY IN-PROGRESS. STAY TUNED.
