@@ -90,7 +90,7 @@ You will be presented with two folders. We will go into both of them, but for no
 
 Here is the basic info for your mod. To use Source2013CE, copy the `sdk2013ce` folder into your Steam's `sourcemods` folder, usually located at `C:\Program Files (x86)\Steam\SteamApps\sourcemods`. Mine is different because my D: partition has more space.
 ![Oh... and go download Gordon Freakman](http://i.imgur.com/dLiz5J3.png)
-__NOTE:__ Wazanator's general tutorial on Source SDK 2013 said to copy the `hl2` folder from your `steamapps\common` folder. This isn't necessary and also we have files edited in the `sdk2013ce` related to the branch so you should probably copy the `sdk2013ce`.
+__NOTE:__ Wazanator's general tutorial on Source SDK 2013 said to copy the `hl2` folder from your `steamapps\common` folder. This isn't necessary as the SDK Base has these files already. Also, we have specific files in the `sdk2013ce` folder related to the branch's features that would be overwritten if you copy the `hl2` folder, so you should probably just copy the `sdk2013ce` folder over.
 
 #SETTING UP THE CODE
 Now go back to your source and pull back up the `sp` folder, but _this_ time go into the `src` folder.
@@ -126,5 +126,23 @@ Once you're done, you need to find client.dll and server.dll. You can find those
 Copy these files to `<path-to-sourcemods>\sdk2013ce\bin`. These are the files your game needs in order to play your mod.
 
 `insert image here`
+
+#STARTING THE GAME
+
+Restart Steam if you haven't already.
+
+Go to your game library and find `sdk2013ce` in your game list. Click on it to select it, then click `Play` to start it.
+
+`insert image here`
+
+Once your game is up and running, it should look something like this: (I edited some files so it may not be exactly like this)
+
+`insert image here`
+
+If you see this, click on `New Game` and select `sdk_vehicles`. If it loads, congrats! You have just installed Source SDK 2013 CE properly.
+
+`insert image here`
+
+I hope this tutorial helped you. If you have any questions, send them through Discord. Farewell, and good luck on your travels!
 
 # THIS PAGE IS CURRENTLY IN-PROGRESS. STAY TUNED.
