@@ -90,7 +90,7 @@ You will be presented with two folders. We will go into both of them, but for no
 
 Here is the basic info for your mod. To use Source2013CE, copy the `sdk2013ce` folder into your Steam's `sourcemods` folder, usually located at `C:\Program Files (x86)\Steam\SteamApps\sourcemods`. Mine is different because my D: partition has more space.
 ![Oh... and go download Gordon Freakman](http://i.imgur.com/dLiz5J3.png)
-__NOTE:__ Wazanator's general tutorial on Source SDK 2013 said to copy the `hl2` folder from your `steamapps\common` folder. This isn't necessary as the SDK Base has these files already. Also, we have specific files in the `sdk2013ce` folder related to the branch's features that would be overwritten if you copy the `hl2` folder, so you should probably just copy the `sdk2013ce` folder over.
+__NOTE:__ Wazanator's general tutorial on Source SDK 2013 said to copy the `hl2` folder from your `steamapps\common\Half Life 2` folder. This isn't necessary as the SDK Base has these files already. Also, we have specific files in the `sdk2013ce` folder related to the branch's features that would be overwritten if you copy the `hl2` folder, so you should probably just copy the `sdk2013ce` folder over.
 
 #SETTING UP THE CODE
 Now go back to your source and pull back up the `sp` folder, but _this_ time go into the `src` folder.
