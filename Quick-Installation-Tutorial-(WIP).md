@@ -67,19 +67,19 @@ If you have never played a singleplayer Source 2013 mod before, follow these ins
 
 Open up Steam. Click on the `Library` tab and select `Tools (#)`
 
-`insert image here`
+![](http://i.imgur.com/nwGEpgb.png)
 
 Scroll down until you see `Source SDK 2013 Base Singleplayer`. Double-click to install.
 
-`insert image here`
+![](http://i.imgur.com/Ix27qca.png)
 
 Once you're done downloading it, right-click it and select `Properties.`
 
-`insert image here`
+![](http://i.imgur.com/AS1ql88.png)
 
 Click on the `Betas` tab and change the top dropdown to `upcoming`. More files will start downloading. This is normal.
 
-`insert image here`
+![](http://i.imgur.com/RYWD1Yp.png)
 
 #SETTING UP THE MOD FOLDER
 Go to your source code (which you _should_ have extracted by now and installed the speech SDK into). Go into the `sp` folder.
@@ -103,7 +103,7 @@ If you only have VS2013 installed, go ahead and double-click the new solution th
 
 If you have multiple versions of VS installed (like me), open VS2013, go to `File>Open...>Solution` and open the solution that way.
 
-`insert image here`
+![](http://i.imgur.com/4ZWSWdY.png)
 
 You may get errors saying some projects is out-of-date. Just click OK to update the projects.
 
@@ -111,37 +111,35 @@ You may get errors saying some projects is out-of-date. Just click OK to update 
 
 We need to make some changes in order to compile the code correctly. On the menu bar, click on `Build>Configuration Manager`. A dialogue box will open. Find a dropdown with `Debug` selected and change it to `Release`. Click `OK`.
 
-`insert image here`
+![](http://i.imgur.com/07E002F.png)
 
 Now go back to the `Build` menu on the menu bar and select `Build Solution.` from it. This is a good time to get a cup of coffee, because you're going to be here for a while.
 
-`insert image here`
+![](http://i.imgur.com/zTlfASx.png)
 
 Once you're done, you need to find client.dll and server.dll. You can find those in the following places:
-* client.dll: `<path-to-git>\sp\src\game\client\Release_mod_[]`
-* server.dll: `<path-to-git>\sp\src\game\server\Release_mod_[]`
-
-### WIP NOTE: The [] is a placeholder.
+* client.dll: `<path-to-git>\sp\src\game\client\Release_sdk2013ce`
+* server.dll: `<path-to-git>\sp\src\game\server\Release_sdk2013ce`
 
 Copy these files to `<path-to-sourcemods>\sdk2013ce\bin`. These are the files your game needs in order to play your mod.
 
-`insert image here`
+![](http://i.imgur.com/9vIR2Bv.png)
 
 #STARTING THE GAME
 
 Restart Steam if you haven't already.
 
-Go to your game library and find `sdk2013ce` in your game list. Click on it to select it, then click `Play` to start it.
+Go to your game library and find `Source CE` in your game list. Click on it to select it, then click `Play` to start it.
 
-`insert image here`
+![](http://i.imgur.com/hW2bBpm.png)
 
-Once your game is up and running, it should look something like this: (I edited some files so it may not be exactly like this)
+Once your game is up and running, it should look something like this:
 
-`insert image here`
+![I don't know why there's a missing texture either. It'll probably get fixed.](http://i.imgur.com/DK1IIYg.jpg)
 
 If you see this, click on `New Game` and select `sdk_vehicles`. If it loads, congrats! You have just installed Source SDK 2013 CE properly.
 
-`insert image here`
+![](http://i.imgur.com/NZXjHSz.jpg)
 
 I hope this tutorial helped you. If you have any questions, send them through Discord. Farewell, and good luck on your travels!
 
