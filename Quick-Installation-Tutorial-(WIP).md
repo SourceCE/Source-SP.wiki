@@ -86,6 +86,7 @@ Go to your source code (which you _should_ have extracted by now and installed t
 ![](http://i.imgur.com/48pz2BN.png)
 
 You will be presented with two folders. We will go into both of them, but for now let's go into the `game` folder.
+
 ![](http://i.imgur.com/N7zEtlz.png)
 
 Here is the basic info for your mod. To use Source2013CE, copy the `sdk2013ce` folder into your Steam's `sourcemods` folder, usually located at `C:\Program Files (x86)\Steam\SteamApps\sourcemods`. Mine is different because my D: partition has more space.
