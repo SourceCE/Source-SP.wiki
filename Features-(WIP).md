@@ -21,6 +21,4 @@ This isn't just a computer rendering mumbo-jumbo term, it's something that happe
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Skin_Subsurface_Scattering.jpg/591px-Skin_Subsurface_Scattering.jpg)
 
-So, it would be cool to add it into Source to give characters' skin a more realistic feel:
-
-![](https://trello-attachments.s3.amazonaws.com/57ce36bda5673cb2e5c3e045/630x300/9522f0ae9cdd05afc8e86465f22ae58f/SSS_compare.jpg)
+So, it would be cool to add it into Source to give characters' skin a more realistic feel.
