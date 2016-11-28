@@ -12,6 +12,6 @@ By default, you're not allowed to mess with our repo. Becoming a contributor all
 
 First, join the Discord, and after you've done some stuff with us in there, ask to be a contributor. Send us your GitHub username, and we'll invite you. Once you accept, you have the Powah. Use Powah responsibly.
 ## How to Use Powah Responsibly
-Please see the Commiting Code of Conduct.
+Please see the [Commiting Code of Conduct](https://github.com/SourceCommunityEditionTeam/SourceCommunityEdition/wiki/Commiting-Code-of-Conduct).
 # I think that's it
 If you have any suggestions about adding new wiki pages, send em through Discord.
