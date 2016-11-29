@@ -1,9 +1,10 @@
-# THIS PAGE IS CURRENTLY IN-PROGRESS. STAY TUNED.
 __This tutorial will eventually be put into the source code itself (when it's finished.) Stay tuned for that too.__
 
-I will update this with pictures later, but for right now here's how to install Source2013CE. (if you want to just play a mod and not develop for this branch... we'll talk to you later.)
+Here's how to install Source2013CE. (if you want to just play a mod and not develop for this branch... we'll talk to you later.)
 
 Be forewarned though: At this stage of development, __ONLY THE `sp` BRANCH IS BEING WORKED ON, SO YOU CANNOT USE THE FEATURES INCLUDED THE `sp` BRANCH WITH THE `mp` BRANCH. THIS TUTORIAL WILL ONLY FOCUS ON THE `sp` BRANCH.__
+
+Once the 'mp' branch gets updated, if you want to make a multiplayer mod, just replace all instances of 'sp' in this tutorial with 'mp'.
 
 Also I'm using [this wiki page](https://developer.valvesoftware.com/wiki/Source_SDK_2013) for a lot of this content, so these directions are only for Windows users.
 
