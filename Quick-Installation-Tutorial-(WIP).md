@@ -144,5 +144,3 @@ If you see this, click on `New Game` and select `sdk_vehicles`. If it loads, con
 ![](http://i.imgur.com/NZXjHSz.jpg)
 
 I hope this tutorial helped you. If you have any questions, send them through Discord. Farewell, and good luck on your travels!
-
-# THIS PAGE IS CURRENTLY IN-PROGRESS. STAY TUNED.
