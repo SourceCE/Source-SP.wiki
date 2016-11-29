@@ -5,7 +5,7 @@
 ```
 
 ### Adding Hooks
-Hooks are global functions that get called by C++ code. First, register you hook:
+Hooks are global functions that get called by C++ code. First, register your hook:
 ```c++
 g_scriptManager.AddHook("HookName");
 ```
