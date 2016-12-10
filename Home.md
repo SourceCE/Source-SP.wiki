@@ -1,6 +1,6 @@
 # Source SDK 2013 Community Edtion
 
-**NOTE: Everything on this wiki is really WIP. You'd be better off asking in the Discord server for answers.**
+**NOTE: Everything on this wiki is WIP. You'd be better off asking in the Discord server for answers.**
 
 This is a variation of Source 2013 with community changes to make the game look, run, and play more efficiently and add tools for developers. Some examples are adding Physically Based Rendering, Biohazard's ShaderEditor, a Lua scripting engine, and more.
 
