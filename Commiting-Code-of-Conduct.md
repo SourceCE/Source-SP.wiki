@@ -1,3 +1,7 @@
+```diff
+- WIP -
+```
+
 **SO, YOU WANTED TO COMMIT TO THE PRESTIGIOUS SOURCE SDK 2013 COMMUNITY EDITION? THERE ARE THREE TRIALS YOU MUST PARTAKE IN BEFORE BEING A COMMIT MASTER:**
 
 1. **The WIP Branch Comes Before All Branches.** Basically, commit to the WIP branch before the master branch. Why? First, anything that's broken can be fixed easily without impacting too many people. Second, it's neater in the commits page. No 1-line commits flooding master. Third, it's courteous to. Be a gentleman.
