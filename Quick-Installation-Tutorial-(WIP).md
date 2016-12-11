@@ -25,13 +25,13 @@ Also see [this wiki page](https://developer.valvesoftware.com/wiki/Source_SDK_20
 
 Line 769
 
-     ```cpp
+```cpp
 const size_t ulLenVendorPreferred = wcslen(pszVendorPreferred); // no size_t
 ```
 
 Line 1418
 
-     ```cpp
+```cpp
 static long CoMemCopyWFEX(const WAVEFORMATEX * pSrc, WAVEFORMATEX ** ppCoMemWFEX) // missing long
 ```
 
