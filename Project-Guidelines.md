@@ -11,4 +11,10 @@ Compiled assets (VTF, MDL, etc) go in the `game/<game>/`
 
 Any third-party code goes in `src/thirdparty/`, and libs can then be copied over to `src/lib/public/`.
 
-If you are creating a new DLL or other core project component, you may create a new folder in `src/` or `src/utils/`, depending on the scale of your component. Try to add new functionality to already existing components first.
+New large-scale systems go in the root `src/` folder. Try to add functionality to existing systems first.
+Development tools can go in `src/utils/`.
+
+## Code
+
+Always follow the [single responsibility principle](https://en.wikipedia.org/wiki/Single_responsibility_principle). Classes like `CBaseEntity` are bloated beyond all reason, and take on a vast amount of responsibilities they don't always need.
+
